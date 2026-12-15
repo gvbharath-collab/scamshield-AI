@@ -36,6 +36,6 @@ Unlike basic link checkers, ScamShield AI aims to investigate the **context** be
 
 💡 Idea / concept stage. Development has not started yet.
 
-## Author
 
-**G.V. Bharath**
+
+
